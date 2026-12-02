@@ -1,0 +1,10 @@
+# Vercel에 올리지 않을 파일들
+# ★ .env(API 키)는 절대 올라가면 안 돼요. 키는 Vercel 사이트의 "환경변수"로 따로 넣어요.
+.env
+.env.*
+!.env.example
+.claude
+docs
+test
+scripts
+node_modules

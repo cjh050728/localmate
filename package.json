@@ -1,0 +1,12 @@
+{
+  "name": "localmate",
+  "version": "1.0.0",
+  "description": "로컬메이트 — 해외 생활, 처음이어도 괜찮아. AI 해외 생활 도우미",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
